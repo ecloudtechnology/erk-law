@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Erk Law: Türk hukuku ve karbon uyumu için Türkçe büyük dil modeli"
+message: "Erk Law'ı kullanırsanız lütfen aşağıdaki gibi atıf yapın. / If you use Erk Law, please cite it as below."
+type: software
+authors:
+  - name: "eCloud Yazılım Teknolojileri"
+    website: "https://www.e-cloud.web.tr"
+    city: "Şanlıurfa"
+    country: TR
+repository-code: "https://github.com/ecloudtechnology/erk-law"
+url: "https://huggingface.co/ecloudtech/Erk-Law"
+abstract: >-
+  Erk Law is a 27-billion-parameter Turkish large language model specialised in
+  Turkish law and in carbon and climate regulation compliance (CBAM, the Turkish
+  ETS and Climate Law No. 7552), built on Qwen3.8-27B. Erk Law was developed for
+  Evrak AI and trained on data compiled from more than 12 million of the over 20
+  million court decisions in Evrak AI.
+keywords:
+  - turkish
+  - turkish-llm
+  - legal-ai
+  - turkish-law
+  - cbam
+  - climate-compliance
+license-url: "https://lisans.e-cloud.web.tr/"
+version: "1.0"
+date-released: "2026-12-24"
