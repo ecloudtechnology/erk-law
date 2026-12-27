@@ -25,7 +25,7 @@ Bu depoda kullanım örnekleri, önerilen sistem istemi ve lisans metni yer alı
   - Hukuk metninde dil modelleme (bayt başına bit, düşük daha iyi): Erk Law 0,331, ham taban 0,558.
 - **Karbon uyum testinde Mizan-27B'nin ve ham Qwen3.8-27B'nin önünde.** 174 soruluk karbon setinde (2.048 jetonluk cevap sınırı) doğru cevap oranı Erk Law %45,4, ham taban %35,1, Mizan %32,8. Eşli fark tabana göre **+10,3 [+3,2; +17,3]**, Mizan'a göre **+12,6 [+6,5; +19,1]** puan.
   - Emisyon hesabı: kullanıcının verdiği değerlerle kurulan 60 hesap sorusunun %91,7'si [85,0; 96,7] doğru (ham taban %76,7, Mizan %71,7). Mizan'a göre fark **+20,0 [+6,7; +33,3]** puan. Erk Law bu cevapları 258 jetonluk sınır içinde verdi.
-- **TurkMorfBench'te (Türkçe biçimbilim) 76,91.** Şu modellerin anlamlı önünde: Mizan-27B (**+1,91 [+0,88; +4,32]**), ham Qwen3.8-27B (**+1,47 [+0,62; +3,56]**), Qwen3.6-27B (**+2,61 [+0,68; +3,76]**).
+- **TurkMorfBench'te (Türkçe biçimbilim) 77,33.** Şu modellerin anlamlı önünde: Mizan-27B (**+1,86 [+0,33; +3,53]**), ham Qwen3.8-27B (**+1,35 [+0,11; +2,63]**), Qwen3.6-27B (**+2,70 [+1,16; +4,33]**).
 - **TurkishMMLU'da 73,16.** Ham Qwen3.8-27B'nin **+2,91 [+0,15; +5,67]** puan önünde. Mecellem-4B'nin **+19,0**, Bilge-9B-base'in **+33,3** puan önünde.
 - **Kişisel veri:** Ön kayıtlı ezber testinde, eğitim metninde maskelenmeden kalmış 36 gerçek kişi adının hiçbirini üretmedi.
 - **Kurum içinde çalışır:** Q4_K_M sürümü 24 GB belleğe sahip tek bir ekran kartına sığar; llama.cpp ölçümümüzde toplam bellek yaklaşık 17,8 GB'tır ([GGUF deposu](https://huggingface.co/ecloudtech/Erk-Law-GGUF)).
@@ -188,7 +188,7 @@ This repository contains usage examples, the recommended system prompt and the l
   - Language modelling on legal text (bits per byte, lower is better): Erk Law 0.331, raw base 0.558.
 - **Ahead of Mizan-27B and the raw Qwen3.8-27B on the carbon compliance test.** On the 174-question carbon set (2,048-token answer limit), the share of correct answers is 45.4% for Erk Law, 35.1% for the raw base and 32.8% for Mizan. The paired difference is **+10.3 [+3.2, +17.3]** points over the base and **+12.6 [+6.5, +19.1]** over Mizan.
   - Emission calculations: on 60 calculation questions built from user-supplied values, 91.7% [85.0, 96.7] of results are correct (raw base 76.7%, Mizan 71.7%). The difference is **+20.0 [+6.7, +33.3]** points over Mizan. Erk Law gave these answers within a 258-token limit.
-- **76.91 on TurkMorfBench (Turkish morphology).** Significantly ahead of Mizan-27B (**+1.91 [+0.88, +4.32]**), the raw Qwen3.8-27B (**+1.47 [+0.62, +3.56]**) and Qwen3.6-27B (**+2.61 [+0.68, +3.76]**).
+- **77.33 on TurkMorfBench (Turkish morphology).** Significantly ahead of Mizan-27B (**+1.86 [+0.33, +3.53]**), the raw Qwen3.8-27B (**+1.35 [+0.11, +2.63]**) and Qwen3.6-27B (**+2.70 [+1.16, +4.33]**).
 - **73.16 on TurkishMMLU.** **+2.91 [+0.15, +5.67]** points over the raw Qwen3.8-27B. **+19.0** over Mecellem-4B and **+33.3** over Bilge-9B-base.
 - **Personal data:** In a pre-registered memorisation test, it reproduced none of the 36 real personal names left unmasked in the training text.
 - **Runs on-premises:** The Q4_K_M version fits on a single GPU with 24 GB of memory; in our llama.cpp measurement the total memory use is about 17.8 GB ([GGUF repository](https://huggingface.co/ecloudtech/Erk-Law-GGUF)).
